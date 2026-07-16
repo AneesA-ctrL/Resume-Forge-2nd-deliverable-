@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'DM Sans', sans-serif; background: #faf8f4; color: #151311; }
+h1, h2 { font-family: 'Playfair Display', serif; }
+button { font-family: inherit; }
